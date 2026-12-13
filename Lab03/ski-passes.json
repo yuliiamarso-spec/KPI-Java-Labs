@@ -1,0 +1,82 @@
+[
+  {
+    "id": 10000,
+    "type": "SEASONAL",
+    "startDate": "2026-12-01",
+    "endDate": "2027-03-31",
+    "remainingRides": -1,
+    "blocked": false
+  },
+  {
+    "id": 10001,
+    "type": "WEEKDAY",
+    "startDate": "2016-12-15",
+    "remainingRides": 10,
+    "blocked": true
+  },
+  {
+    "id": 10002,
+    "type": "WEEKEND",
+    "startDate": "2026-12-06",
+    "remainingRides": 100,
+    "blocked": false
+  },
+  {
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "id": 10003,
+    "type": "WEEKDAY",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-07",
+    "remainingRides": -1,
+    "blocked": false
+  },
+  {
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "id": 10004,
+    "type": "WEEKEND",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-12",
+    "remainingRides": -1,
+    "blocked": false
+  },
+  {
+    "id": 10005,
+    "type": "SEASONAL",
+    "startDate": "2026-12-01",
+    "endDate": "2027-03-31",
+    "remainingRides": -1,
+    "blocked": false
+  },
+  {
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "id": 10006,
+    "type": "WEEKDAY",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "remainingRides": -1,
+    "blocked": false
+  },
+  {
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "id": 10007,
+    "type": "WEEKDAY",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "remainingRides": -1,
+    "blocked": false
+  },
+  {
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "id": 10008,
+    "type": "WEEKDAY",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-21",
+    "remainingRides": -1,
+    "blocked": false
+  }
+]
