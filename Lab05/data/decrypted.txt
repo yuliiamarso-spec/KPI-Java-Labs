@@ -1,0 +1,5 @@
+Hello World
+I love Java
+Java is a programming language
+Today we are learning Java input and output streams
+Good morning
